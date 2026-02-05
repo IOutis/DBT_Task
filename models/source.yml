@@ -1,0 +1,6 @@
+sources:
+  - name: shopify_orders
+    database: dbt-training-485209
+    schema: task
+    tables:
+      - name: shopify_orders
